@@ -1,0 +1,19 @@
+def modified_caesar_cipher(text):
+    result = ""
+    for char in text:
+        if char.isalpha():
+            if char.lower() in "aeiou":
+                shift = 5
+            else:
+                shift = 2
+            shifted = chr((ord(char.upper()) - 65 + shift) % 26 + 65)
+            if char.islower():
+                shifted = shifted.lower()
+            result += shifted
+        else:
+            result += char
+    return result
+
+text = input("Enter text to encrypt (Modified Caesar Cipher): ")
+encrypted = modified_caesar_cipher(text)
+print("Encrypted Text:", encrypted)
