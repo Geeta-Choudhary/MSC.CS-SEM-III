@@ -12,6 +12,12 @@ intersection = [min(a, b) for a, b in zip(A, B)]
 complement_A = [1 - a for a in A]
 complement_B = [1 - b for b in B]
 
+# Fuzzy Difference A - B = min(A, 1 - B)
+difference_A_B = [min(a, 1 - b) for a, b in zip(A, B)]
+
+# Fuzzy Difference B - A = min(B, 1 - A)
+difference_B_A = [min(b, 1 - a) for a, b in zip(A, B)]
+
 
 algebraic_sum = [a + b - (a * b) for a, b in zip(A, B)]
 

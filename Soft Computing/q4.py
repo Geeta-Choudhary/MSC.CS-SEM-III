@@ -12,6 +12,6 @@ lambda_threshold = 0.5
 
 lambda_cut = list(filter(lambda item: item[1] >= lambda_threshold, fuzzy_set.items()))
 
-
+ 
 print("Original Fuzzy Set:", fuzzy_set)
 print("Lambda Cut (λ >= 0.5):", dict(lambda_cut))
